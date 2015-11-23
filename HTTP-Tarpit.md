@@ -1,5 +1,3 @@
-The idea of HTTP Tarpit is effectively this:  
-
 Layer 1:  
 Every time a response generator passes a response with a 200 (OK) code back to the API, the code is randomly changed to something which normal browsers treat the same way as a 200, but which causes (many) scanners issues.
 
